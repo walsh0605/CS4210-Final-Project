@@ -36,4 +36,4 @@ Running `src/train.py` creates these files under `checkpoints/`:
 - `results.json` - cross-validation results and held-out evaluation metrics.
 - `dashboard_predictions.csv` - held-out customer features, actual outcomes, predicted outcomes, and churn probabilities for Power BI.
 
-The current prediction threshold is 0.40. It was adjusted after reviewing held-out results, so the reported test metrics are exploratory rather than a final unbiased estimate. For a final evaluation, choose the threshold using validation data and reserve a test set for one final assessment.
+The current prediction threshold is 0.40. It was adjusted after reviewing held-out results, so the reported test metrics are exploratory rather than a final unbiased estimate. 
